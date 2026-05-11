@@ -1,0 +1,312 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F8F5F2;
+  color: #2B2B2B;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1,
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  animation: fadeUp 1.2s ease;
+}
+
+.hero p {
+  max-width: 600px;
+  line-height: 1.8;
+  color: #5a5a5a;
+  animation: fadeUp 1.8s ease;
+}
+
+.scroll {
+  margin-top: 40px;
+  color: #B08968;
+  letter-spacing: 3px;
+  animation: float 2s infinite;
+}
+
+.about,
+.final {
+  text-align: center;
+}
+
+.about h2,
+.gallery h2,
+.love h2,
+.final h2 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+.about p,
+.final p {
+  max-width: 700px;
+  line-height: 2;
+  color: #555;
+}
+
+.memory-slider {
+  width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 20px 0;
+}
+
+.memory-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.memory-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+.memory-card {
+  min-width: 280px;
+  background: white;
+  border-radius: 24px;
+  padding: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  scroll-snap-align: center;
+  transition: 0.4s;
+}
+
+.memory-card:hover {
+  transform: translateY(-8px);
+}
+
+.memory-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.memory-card p {
+  text-align: center;
+  margin-top: 12px;
+  color: #666;
+}
+
+.video-section {
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.video-section h2 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.video-card {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  max-width: 700px;
+  margin: auto;
+  transition: 0.3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-8px);
+}
+
+.video-card video {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.video-card p {
+  margin-top: 10px;
+  color: #666;
+}
+
+
+.love-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.love-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: 0.4s;
+}
+
+.love-card:hover {
+  transform: scale(1.03);
+}
+
+.love-card span {
+  font-size: 2rem;
+}
+
+.love-card p {
+  margin-top: 10px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.final p {
+  margin-top: 20px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: rgba(176, 137, 104, 0.4);
+  font-size: 18px;
+  animation: rise linear forwards;
+  pointer-events: none;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%,100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .about h2,
+  .gallery h2,
+  .love h2,
+  .final h2 {
+    font-size: 2.2rem;
+  }
+
+  section {
+    padding: 70px 8%;
+  }
+}
+.beginning {
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.beginning h2 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.beginning p {
+  max-width: 750px;
+  margin: 15px auto;
+  line-height: 2;
+  color: #555;
+}
+
+.signature {
+  margin-top: 30px;
+  font-weight: 500;
+  color: #2B2B2B;
+  font-size: 1.1rem;
+}
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .about h2,
+  .gallery h2,
+  .love h2,
+  .final h2,
+  .promises h2,
+  .beginning h2,
+  .video-section h2 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+
+  .slider {
+    width: 260px;
+    height: 360px;
+  }
+
+  .slides img {
+    height: 360px;
+  }
+
+  .memory-card {
+    min-width: 240px;
+  }
+
+  .video-card {
+    max-width: 100%;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+}

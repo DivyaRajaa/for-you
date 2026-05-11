@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For You ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <section class="hero">
+    <h1>For My Mine</h1>
+
+    <p>
+      In a world full of temporary things,
+      you became my favorite constant.
+      This little space was made only for you.
+    </p>
+
+    <div class="scroll">SCROLL ↓</div>
+  </section>
+  <section class="beginning">
+  <h2>How It All Began</h2>
+
+  <p>
+    I met you on December 8, 2025 at Koyambedu busy stop.
+    Just a 5-second eye contact… one bus journey… and everything changed.
+  </p>
+
+  <p>
+    That moment brought both of us together in a way I can never explain.
+    I still remember that eye contact like it just happened yesterday.
+  </p>
+
+  <p>
+    Before meeting you, I didn’t really believe in love.
+    But after that moment, you made me believe in it again.
+  </p>
+
+  <p>
+    Thank you for coming into my life.
+    You are my person, my man, and I don’t want to lose you to anyone.
+  </p>
+
+  <p class="signature">
+    I love you Prem
+  </p>
+</section>
+ 
+ <section class="gallery">
+  <h2>Our Memories</h2>
+
+  <div class="memory-slider">
+
+    <div class="memory-track">
+
+      <div class="memory-card">
+        <img src="./img6.jpeg" alt="">
+        <p>My Favorite Day</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="./img1.jpeg" alt="">
+        <p>His First Move</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="./img2.jpeg" alt="">
+        <p>Our Fist pic</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="./img3.jpeg" alt="">
+        <p>Your eyes</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="./img4.jpeg" alt="">
+        <p>My First Message</p>
+      </div>
+      <div class="memory-card">
+        <img src="./img5.jpeg" alt="">
+        <p>Late Night Calls</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="./img7.jpeg" alt="">
+        <p>Favorite Memory</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="./img8.jpeg" alt="">
+        <p>Deeksha(5/5)</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<section class="video-section">
+  <h2>A Little Moment for You</h2>
+
+  <div class="video-card">
+    <video controls>
+      <source src="./love.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <p>Just for you Prem ❤️</p>
+  </div>
+</section>
+
+  <section class="love">
+    <h2>Three Promises</h2>
+
+    <div class="love-container">
+
+      <div class="love-card">
+        <span>♡</span>
+        <p>
+          I will never leave you Prem Trust me ....
+        </p>
+      </div>
+
+      <div class="love-card">
+        <span>♡</span>
+        <p>
+          I will always love you.
+        </p>
+      </div>
+
+      <div class="love-card">
+        <span>♡</span>
+        <p>
+          I will always love you, even in silence.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="final">
+    <h2>One Last Thing Prem</h2>
+
+    <p>
+      If I had to choose again,
+      I would still choose you.
+      Again and again.
+    </p><br>
+    <p>
+     I Love You Prem🫴🫀
+    </p>
+
+
+  </section>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+
+      heart.innerHTML = "♡";
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 500);
+  </script>
+
+</body>
+</html>
